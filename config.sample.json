@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "listings": [
+    {
+      "name": "Search",
+      "type": "url",
+      "target": "https://duckduckgo.com",
+      "description": "Web search"
+    },
+    {
+      "name": "Python Docs",
+      "type": "url",
+      "target": "https://docs.python.org/3/",
+      "description": "Official Python documentation"
+    },
+    {
+      "name": "Hosts File",
+      "type": "file",
+      "target": "C:\\Windows\\System32\\drivers\\etc\\hosts",
+      "description": "Opens with the default app for the file type"
+    },
+    {
+      "name": "Side Project",
+      "description": "Group heading with no target of its own",
+      "children": [
+        {
+          "name": "Repository",
+          "type": "url",
+          "target": "https://github.com/",
+          "description": "Source code",
+          "tag": "Side Project"
+        },
+        {
+          "name": "Issue Tracker",
+          "type": "url",
+          "target": "https://github.com/issues",
+          "description": "Open work",
+          "tag": "Side Project"
+        }
+      ]
+    }
+  ]
+}
