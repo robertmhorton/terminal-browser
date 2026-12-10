@@ -135,7 +135,7 @@ def add_project(listings: list[dict[str, Any]]) -> bool:
     name = prompt_non_empty("Project name: ")
     target = prompt_non_empty("Project target: ")
     description = prompt_non_empty("Project description: ")
-    item_type = prompt_with_default("Project type", "url")
+    item_type = prompt_with_default("Project type (url/file)", "url")
 
     if target_exists(listings, target):
         print("An item with that target already exists. No changes made.")
