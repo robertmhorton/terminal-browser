@@ -86,8 +86,6 @@ URLs open in your default browser. Files open with the default app for their typ
 - `tag`: optional label that search also matches
 - `children`: optional nested listings
 
-A listing with no `target` is a group heading. Only its children are numbered and selectable. Listings are sorted by name.
-
 See [config.sample.json](config.sample.json) for a working example.
 
 ## Config helper
